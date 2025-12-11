@@ -32,7 +32,6 @@ function getWeather() {
     })
     .then(weatherData => {
       if (!weatherData) return;
-       console.log(weatherData);
 
       const w = weatherData.current_weather;
 
